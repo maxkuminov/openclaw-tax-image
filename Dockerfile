@@ -4,7 +4,7 @@
 # its multi-arch index digest. Renovate bumps tag and digest together
 # (renovate.json); scripts/ci.sh refuses any other FROM shape and checks the
 # base image's org.opencontainers.image.revision against upstream tag v<version>.
-FROM ghcr.io/openclaw/openclaw:2026.12.23@sha256:909fb2622dd9aa6bf7f64357ecab1a697e03cf2b708fa61ee47658e7ab4c15ae
+FROM ghcr.io/openclaw/openclaw:2026.12.27@sha256:d79d3e568b873ffb5980f8938b0eb21cd9082bde30104c8d057a6143971e8033
 
 USER root
 # - apt-get upgrade: the OS layer is ours to fix (the Trivy OS gate blocks on
